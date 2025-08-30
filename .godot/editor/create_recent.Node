@@ -1,0 +1,14 @@
+Button
+VBoxContainer
+Label
+TextEdit
+CenterContainer
+RichTextLabel
+AnimatedSprite2D
+NavigationObstacle2D
+NavigationRegion2D
+Timer
+CollisionShape2D
+Node2D
+StaticBody2D
+CanvasLayer

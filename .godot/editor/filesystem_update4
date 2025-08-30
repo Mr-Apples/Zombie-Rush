@@ -1,0 +1,12 @@
+res://Scenes/MainScene.tscn
+res://Assets/ButtonNormal.tres
+res://Assets/ButtonHovered.tres
+res://Scripts/MainScene.gd
+res://Scenes/player.tscn
+res://Scenes/Bullet.tscn
+res://Scenes/Zombie.tscn
+res://Scenes/MainMenu.tscn
+res://Scenes/Barrier.tscn
+res://Scripts/Barrier.gd
+res://Scripts/MainMenu.gd
+res://Scripts/PauseMenu.gd

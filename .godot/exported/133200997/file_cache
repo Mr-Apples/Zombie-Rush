@@ -1,0 +1,8 @@
+res://Assets/ButtonHovered.tres::3ad011b06359dff243c5dc4dc01edf92::1732588200::res://.godot/exported/133200997/export-8ecd31abb6b84752196e6c36b66230ac-ButtonHovered.res
+res://Assets/ButtonNormal.tres::e69ac97805de16b33e7a566c34c3237f::1732588200::res://.godot/exported/133200997/export-fdea836ac2ed98708bffb3a4c5edbd06-ButtonNormal.res
+res://Scenes/Barrier.tscn::f3d7fe4b6fe4968da59c34475a5c7088::1732588202::res://.godot/exported/133200997/export-42abf9104426ec36baf9251d4a4daf62-Barrier.scn
+res://Scenes/Bullet.tscn::461082ddf2fe6bd1c47e48b9c9de04e1::1732588200::res://.godot/exported/133200997/export-af750b9c4b9ebab46d11aac95c540e43-Bullet.scn
+res://Scenes/MainMenu.tscn::1e4a4533a721a1cf1b05dd713e99f05b::1732588200::res://.godot/exported/133200997/export-5d46f2c25b5b7595677274e5845c73b8-MainMenu.scn
+res://Scenes/MainScene.tscn::fc26e6040567d769e79968884b827f87::1732588200::res://.godot/exported/133200997/export-d70913d46bf01eab1d3098718c300f2e-MainScene.scn
+res://Scenes/player.tscn::709b4e584e42279d7330f8ca3270b45e::1732588200::res://.godot/exported/133200997/export-1753c997600d68ab5d20ae99fddb15c6-player.scn
+res://Scenes/Zombie.tscn::6b74ae8a75bbb64218135f7334040f78::1732588200::res://.godot/exported/133200997/export-c4106c168e4fdc9e80dbb439ce084c70-Zombie.scn
